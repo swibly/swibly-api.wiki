@@ -1,5 +1,3 @@
-
-
 # 👀 Arkhon API Wiki 🗿
 
 > [!CAUTION]
