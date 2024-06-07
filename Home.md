@@ -34,6 +34,8 @@ git clone https://github.com/swibly/arkhon-api
 cd arkhon-api
 ```
 
+---
+
 2. Após estarmos dentro do projeto, devemos fazer algumas configurações prévias
 
 Copie o arquivo [`.env.example`](https://github.com/swibly/arkhon-api/blob/main/.env.example) para `.env`...
@@ -58,6 +60,8 @@ JWT_SECRET=jwtsecret
 
 > Veja [a seção de configuração](#Configuração) para mais informações.
 
+---
+
 3. Proximo passo é construir o binário:
 
 ```bash
@@ -65,6 +69,8 @@ go build -race -o build/api -v ./cmd/api/main.go
 # ou
 make build
 ```
+
+---
 
 4. Antes de rodar o projeto, tenha certeza de que o banco está rodando. Você pode subir um banco simples utilizando **Docker**:
 
@@ -75,6 +81,19 @@ make up
 ```
 
 > Para derrubar basta `docker compose down` ou `make down`.
+
+---
+
+5. Então, rode a API:
+
+```bash
+./build/api
+# ou
+make run
+```
+
+> [!TIP]
+> Você pode rodar `make` que irá automaticamente construir o projeto (`make build`) e executar o projeto (`make run`).
 
 Por fim, faça requisições na porta (por padrão): [`0.0.0.0:8080`](https://localhost:8080)
 
