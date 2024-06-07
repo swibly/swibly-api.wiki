@@ -36,7 +36,7 @@ cd arkhon-api
 
 2. Após estarmos dentro do projeto, devemos fazer algumas configurações prévias
 
-    a. Copie o arquivo [`.env.example`](https://github.com/swibly/arkhon-api/blob/main/.env.example) para `.env`...
+Copie o arquivo [`.env.example`](https://github.com/swibly/arkhon-api/blob/main/.env.example) para `.env`...
 
 ```bash
 cp .env.example .env
