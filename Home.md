@@ -44,7 +44,7 @@ cp .env.example .env
 
 ...a configuração **NÃO É OBRIGATÓRIA**, a API é configurada para utilizar um banco local rodando em **Docker** por padrão e um _secret_ **JWT** muito simples.
 
-- Padrão:
+Padrão:
 
 ```env
 POSTGRES_HOST=localhost
