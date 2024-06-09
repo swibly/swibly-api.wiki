@@ -20,7 +20,7 @@ Antes de continuarmos, você deve se atentar e verificar se as seguintes ferrame
 > [!TIP]
 > Utilize sempre os comandos `make` (ou tente, pelo menos), pois os scripts são oficialmente suportados pela equipe da _Arkhon_. Eles automatizam tarefas tediosas e podem realizar outras adicionais.
 
-## Processo de Configuração e Construção Localmente
+## Processo de Configuração e Construção Localmente (DEPRECIADO)
 
 > [!WARNING]
 > O uso da API em ambientes **Windows**, **MacOS/OSX** ou **outros não baseados em GNU/Linux** não é oficialmente suportado e pode não funcionar corretamente.
