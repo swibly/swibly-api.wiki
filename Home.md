@@ -7,6 +7,30 @@
 
 **Arkhon** é uma plataforma dedicada à criação de plantas baixas digitais, com um foco específico em arquitetura. O projeto _arkhon-api_ constitui o Back-end da nossa plataforma, sendo conduzido por uma API escrita em _Golang_. Este componente desempenha um papel fundamental na infraestrutura técnica da **Arkhon**, facilitando a gestão eficiente dos dados e operações essenciais. O projeto foi concebido pela equipe **Swibly**, visando oferecer soluções tecnológicas acessíveis e eficazes para o campo da arquitetura digital.
 
+## Construção via Docker/DockerHUB (Recomendado)
+
+Existem várias maneiras de rodar imagens Docker.
+
+Podemos pegar diretamente do [DockerHUB](https://hub.docker.com/repository/docker/devkcud/arkhon-api/tags)...
+
+```bash
+docker pull devkcud/arkhon-api:latest
+```
+
+...por fim, rodar a API:
+
+```bash
+docker run \
+    --env POSTGRES_HOST=some-place \
+    --env POSTGRES_DB=some-db \
+    --env POSTGRES_USER=some-user \
+    --env POSTGRES_PASSWORD=some-pass \
+    --env POSTGRES_SSLMODE=maybe-disable-maybe-require \
+    --env JWT_SECRET=shhhh-its-a-secret \
+    -p 8080:8080 \
+    devkcud/arkhon-api:latest
+```
+
 ## Pré-requisitos
 
 Antes de continuarmos, você deve se atentar e verificar se as seguintes ferramentas estão instaladas:
