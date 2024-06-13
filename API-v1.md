@@ -215,10 +215,10 @@ Não é necessário um body.
 
 ```ts
 // Para este exemplo, utilizaremos o pacote `axios`
-// que pode ser facilmente instalado via
-// `npm`, `yarn`, `pnpm`ou `bun` (ou similar)
+// que pode ser facilmente instalado via `npm`, `yarn`,
+// `pnpm`, `bun` ou similar
 //
-// E.g.: `bun i axios`
+// Exemplo: `bun i axios`
 //
 // A tipagem de dados se encontra na seção abaixo, desta Wiki: `RegisterBody`, `Return` etc.
 
