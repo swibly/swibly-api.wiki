@@ -3,7 +3,7 @@
 - Grupo: `/v1/auth`
 - Exemplos: `/v1/auth/register`, `/v1/auth/login`, ...
 
-> [!WARNING]:
+> [!WARNING]
 > Isso não será explicado novamente: quando houver tipo (string, int etc.) na `chave`, tal será volátil.  
 > Exemplo:
 
