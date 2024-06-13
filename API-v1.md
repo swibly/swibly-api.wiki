@@ -4,15 +4,15 @@
 - Exemplos: `/v1/auth/register`, `/v1/auth/login`, ...
 
 > [!WARNING]
-> Isso não será explicado novamente: quando houver tipo (string, int etc.) na `chave`, tal será volátil.  
+> Isso não será explicado novamente: quando houver `tipo` (string, int etc.) na `chave`, tal será volátil.  
 > Exemplo:
-
-```jsonc
-{
-  // Aqui `"string"` será uma chave volátil (poderá mudar, não será fixo). Diferente de `0`, que será seu valor fixo.
-  "string": 0
-}
-```
+>
+> ```jsonc
+> {
+>   // Aqui `"string"` será uma chave volátil (poderá mudar, não será fixo). Diferente de `0`, que será seu valor fixo.
+>   "string": 0
+> }
+> ```
 
 ## POST `/register`
 
