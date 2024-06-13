@@ -187,3 +187,43 @@ Retorno: `200`, `400`, `401`, `500`
 Headers Obrigatórios:
 
 - Bearer/Authorization (Autenticação JWT)
+
+# Tipagem Copy-Paste
+
+Typescript:
+
+```ts
+type RegisterBody = {
+  firstname: string;
+  lastname: string;
+  username: string;
+  email: string;
+  password: string;
+};
+
+type LoginBody = {
+  username: string | undefined;
+  email: string | undefined;
+  password: string;
+};
+
+type UpdateBody = {
+  firstname: string | undefined;
+  lastname: string | undefined;
+  username: string | undefined;
+  bio: string | undefined;
+  verified: string | undefined;
+  email: string | undefined;
+  password: string | undefined;
+  country: string | undefined;
+  language: string | undefined;
+};
+
+type DeleteBody = {};
+
+type Return = {
+  readonly message: string | undefined;
+  readonly token: string | undefined;
+  readonly error: string | Record<string, string> | undefined;
+};
+```
