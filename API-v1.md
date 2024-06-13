@@ -210,6 +210,9 @@ Não é necessário um body.
 
 # 📬️ Exemplo de Requisição
 
+> [!CAUTION]
+> Este exemplo NÃO deve ser usado em ambiente de produção devido à sua origem de demonstração e falta de tratamento de erros.
+
 ```ts
 // Para este exemplo, utilizaremos o pacote `axios`
 // que pode ser facilmente instalado via
@@ -260,7 +263,7 @@ async function deleteUser(token: string): Promise<void> {
   }
 }
 
-// ATENÇÃO: Este usuário é apenas para demonstração e não tem utilidade real em nosso banco de dados.
+// ATENÇÃO: Este usuário é usado APENAS para demonstração e não tem utilidade real em nosso banco de dados.
 const token = await registerUser({
   firstname: "André",
   lastname: "Albanese",
