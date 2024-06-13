@@ -208,6 +208,70 @@ Não é necessário um body.
 
 - Bearer/Authorization (Autenticação JWT)
 
+# 📬️ Exemplo de Requisição
+
+```ts
+// Para este exemplo, utilizaremos o pacote `axios`
+// que pode ser facilmente instalado via
+// `npm`, `yarn`, `pnpm`ou `bun` (ou similar)
+//
+// E.g.: `bun i axios`
+//
+// A tipagem de dados se encontra na seção abaixo, desta Wiki: `RegisterBody`, `Return` etc.
+
+import axios from "axios";
+
+// Definimos uma URL base para todas as nossas operações posteriores
+const baseURL = "https://api.swibly.org/v1/auth";
+
+async function registerUser(newUser: RegisterBody): Promise<string> {
+  try {
+    // `axios.post` manda uma requisição POST para o URL com o objeto de usuário
+    const response = await axios.post(`${baseURL}/register`, newUser);
+
+    const data = response.data as Return;
+
+    // `data.token` seria o token JWT para autenticação
+    return data.token!;
+  } catch (e: any) {
+    if (e.response.data.error) {
+      // No mundo real teria uma maior atenção no tratamento de erros,
+      // já que, o `e.data.error` pode retornar tanto uma string quanto um objeto
+      console.log(e.response.data.error);
+    }
+
+    return "";
+  }
+}
+
+// Para que este tutorial seja mais conciso, não irei colocar todos os métodos possíveis, apenas os relevantes.
+
+async function deleteUser(token: string): Promise<void> {
+  try {
+    await axios.delete(`${baseURL}/delete`, {
+      headers: {
+        Authorization: token,
+      },
+    });
+  } catch (e: any) {
+    if (e.response.data.error) {
+      console.log(e.response.data.error);
+    }
+  }
+}
+
+// ATENÇÃO: Este usuário é apenas para demonstração e não tem utilidade real em nosso banco de dados.
+const token = await registerUser({
+  firstname: "André",
+  lastname: "Albanese",
+  username: "devkcud",
+  email: "devkcud@swibly.org",
+  password: "C0mpl3%P@$sW0rd!",
+});
+
+await deleteUser(token);
+```
+
 # 📄 Tipagem Copy-Paste
 
 ```ts
