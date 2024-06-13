@@ -210,8 +210,6 @@ Não é necessário um body.
 
 # 📄 Tipagem Copy-Paste
 
-## Typescript
-
 ```ts
 type RegisterBody = {
   firstname: string;
@@ -222,28 +220,28 @@ type RegisterBody = {
 };
 
 type LoginBody = {
-  username: string | undefined;
-  email: string | undefined;
+  username?: string;
+  email?: string;
   password: string;
 };
 
 type UpdateBody = {
-  firstname: string | undefined;
-  lastname: string | undefined;
-  username: string | undefined;
-  bio: string | undefined;
-  verified: string | undefined;
-  email: string | undefined;
-  password: string | undefined;
-  country: string | undefined;
-  language: string | undefined;
+  firstname?: string;
+  lastname?: string;
+  username?: string;
+  bio?: string;
+  verified?: string;
+  email?: string;
+  password?: string;
+  country?: string;
+  language?: string;
 };
 
 type DeleteBody = {};
 
 type Return = {
-  readonly message: string | undefined;
-  readonly token: string | undefined;
-  readonly error: string | Record<string, string> | undefined;
+  readonly message?: string;
+  readonly token?: string;
+  readonly error?: string | Record<string, string>;
 };
 ```
