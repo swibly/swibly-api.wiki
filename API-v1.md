@@ -3,9 +3,20 @@
 - Grupo: `/v1/auth`
 - Exemplos: `/v1/auth/register`, `/v1/auth/login`, ...
 
+> [!WARNING]:
+> Isso não será explicado novamente: quando houver tipo (string, int etc.) na `chave`, tal será volátil.  
+> Exemplo:
+
+```json
+{
+  // Aqui `"string"` será uma chave volátil (poderá mudar, não será fixo). Diferente de `0`, que será seu valor fixo.
+  "string": 0
+}
+```
+
 ## POST `/register`
 
-Body:
+### Body
 
 ```json
 {
@@ -19,7 +30,9 @@ Body:
 
 ---
 
-Retorno: `200`, `400`, `401`, `500`
+### Retorno
+
+- Statuses possíveis: `200`, `400`, `401`, `500`
 
 ```json
 {
@@ -42,18 +55,17 @@ Retorno: `200`, `400`, `401`, `500`
 }
 ```
 
-> O "error" pode ser um `Object` que contenha `chave`: `valor`. Onde `chave` é o campo que foi colocado incorretamente.  
-> ⚠️: Isso não será explicado novamente: quando houver tipo (string, int etc.) na `chave`, tal será volátil.
+> O "error" pode ser um `Object` que contenha `chave`: `valor`. Onde `chave` é o campo que foi colocado incorretamente.
 
 ---
 
-Headers Obrigatórios:
+### Headers Obrigatórios
 
 - Nenhum
 
 ## POST `/login`
 
-Body:
+### Body
 
 ```json
 {
@@ -67,7 +79,9 @@ Body:
 
 ---
 
-Retorno: `200`, `400`, `401`, `500`
+### Retorno
+
+- Statuses possíveis: `200`, `400`, `401`, `500`
 
 ```json
 {
@@ -94,31 +108,33 @@ Retorno: `200`, `400`, `401`, `500`
 
 ---
 
-Headers Obrigatórios:
+### Headers Obrigatórios
 
 - Nenhum
 
 ## PATCH `/update`
 
-Body (todos os parametros são opcionais):
+### Body
 
 ```json
 {
-  "firstname": "string",
-  "lastname": "string",
-  "username": "string",
-  "bio": "string",
-  "verified": "string",
-  "email": "string",
-  "password": "string",
-  "country": "string",
-  "language": "string"
+  "firstname": "string (opcional)",
+  "lastname": "string (opcional)",
+  "username": "string (opcional)",
+  "bio": "string (opcional)",
+  "verified": "string (opcional)",
+  "email": "string (opcional)",
+  "password": "string (opcional)",
+  "country": "string (opcional)",
+  "language": "string (opcional)"
 }
 ```
 
 ---
 
-Retorno: `200`, `400`, `401`, `500`
+### Retorno
+
+- Statuses possíveis: `200`, `400`, `401`, `500`
 
 ```json
 {
@@ -144,13 +160,13 @@ Retorno: `200`, `400`, `401`, `500`
 
 ---
 
-Headers Obrigatórios:
+### Headers Obrigatórios
 
 - Bearer/Authorization (Autenticação JWT)
 
 ## DELETE `/delete`
 
-Body:
+### Body
 
 ```text
 Não é necessário um body.
@@ -158,7 +174,9 @@ Não é necessário um body.
 
 ---
 
-Retorno: `200`, `400`, `401`, `500`
+### Retorno
+
+- Statuses possíveis: `200`, `400`, `401`, `500`
 
 ```json
 {
@@ -184,13 +202,13 @@ Retorno: `200`, `400`, `401`, `500`
 
 ---
 
-Headers Obrigatórios:
+### Headers Obrigatórios
 
 - Bearer/Authorization (Autenticação JWT)
 
-# Tipagem Copy-Paste
+# 📄 Tipagem Copy-Paste
 
-Typescript:
+## Typescript
 
 ```ts
 type RegisterBody = {
