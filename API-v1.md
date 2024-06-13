@@ -13,6 +13,8 @@
 >   "string": 0
 > }
 > ```
+>
+> Um equivalente em Typescript seria: `Record<string, 0>` que é o mesmo que `{ [x: string]: 0 }`
 
 ## POST `/register`
 
