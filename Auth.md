@@ -1,5 +1,7 @@
 # 🛡️ Auth
 
+Esta página é dedicada ao grupo de rotas responsável pela implementação e gerenciamento de autenticação de usuários, garantindo o acesso de clientes aos produtos da Swibly.
+
 - Grupo: `/v1/auth`
 - Exemplos: `/v1/auth/register`, `/v1/auth/login`, ...
 
