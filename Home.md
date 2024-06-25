@@ -1,20 +1,17 @@
-# 👀 Arkhon API Wiki 🗿
-
-> [!CAUTION]
-> O uso ou desenvolvimento **NÃO** oficial é desaconselhado devido às frequentes alterações de código, o que pode resultar em comportamentos imprevistos ou falhas críticas, tanto quanto mudança dos nomes, licenças e identificadores.
+# 👀 Swibly API Wiki 🗿
 
 ## Sobre
 
-**Arkhon** é uma plataforma dedicada à criação de plantas baixas digitais, com um foco específico em arquitetura. O projeto _arkhon-api_ constitui o Back-end da nossa plataforma, sendo conduzido por uma API escrita em _Golang_. Este componente desempenha um papel fundamental na infraestrutura técnica da **Arkhon**, facilitando a gestão eficiente dos dados e operações essenciais. O projeto foi concebido pela equipe **Swibly**, visando oferecer soluções tecnológicas acessíveis e eficazes para o campo da arquitetura digital.
+A Swibly é uma empresa dedicada a criar soluções inovadoras por meio da tecnologia. Fundada com o propósito de transformar desafios complexos em oportunidades, a Swibly se destaca no mercado por sua abordagem centrada no cliente e foco constante em inovação.
 
 ## Construção via Docker/DockerHUB (Recomendado)
 
 Existem várias maneiras de rodar imagens Docker.
 
-Podemos pegar diretamente do [DockerHUB](https://hub.docker.com/repository/docker/devkcud/arkhon-api/tags)...
+Podemos pegar diretamente do [DockerHUB](https://hub.docker.com/repository/docker/devkcud/swibly-api/tags)...
 
 ```bash
-docker pull devkcud/arkhon-api:latest
+docker pull devkcud/swibly-api:latest
 ```
 
 ...por fim, rodar a API:
@@ -28,7 +25,7 @@ docker run \
     --env POSTGRES_SSLMODE=maybe-disable-maybe-require \
     --env JWT_SECRET=shhhh-its-a-secret \
     -p 8080:8080 \
-    devkcud/arkhon-api:latest
+    devkcud/swibly-api:latest
 ```
 
 ## Pré-requisitos
@@ -42,7 +39,7 @@ Antes de continuarmos, você deve se atentar e verificar se as seguintes ferrame
 | Make/Makefile | `4.4.1`                 | ✔️ (Local) |
 
 > [!TIP]
-> Utilize sempre os comandos `make` (ou tente, pelo menos), pois os scripts são oficialmente suportados pela equipe da _Arkhon_. Eles automatizam tarefas tediosas e podem realizar outras adicionais.
+> Utilize sempre os comandos `make` (ou tente, pelo menos), pois os scripts são oficialmente suportados pela equipe da _Swibly_. Eles automatizam tarefas tediosas e podem realizar outras adicionais.
 
 ## Processo de Configuração e Construção Localmente (❗️DEPRECIADO❗️)
 
@@ -52,15 +49,15 @@ Antes de continuarmos, você deve se atentar e verificar se as seguintes ferrame
 1. Primeiramente, devemos clonar o repositório utilizando `git`:
 
 ```bash
-git clone https://github.com/swibly/arkhon-api
-cd arkhon-api
+git clone https://github.com/swibly/swibly-api
+cd swibly-api
 ```
 
 ---
 
 2. Após estarmos dentro do projeto, devemos fazer algumas configurações prévias
 
-Copie o arquivo [`.env.example`](https://github.com/swibly/arkhon-api/blob/main/.env.example) para `.env`...
+Copie o arquivo [`.env.example`](https://github.com/swibly/swibly-api/blob/main/.env.example) para `.env`...
 
 ```bash
 cp .env.example .env
@@ -72,9 +69,9 @@ Padrão:
 
 ```env
 POSTGRES_HOST=localhost
-POSTGRES_DB=arkhon-db
-POSTGRES_USER=arkhon-db_owner
-POSTGRES_PASSWORD=arkhon
+POSTGRES_DB=swibly-db
+POSTGRES_USER=swibly-db_owner
+POSTGRES_PASSWORD=swibly
 POSTGRES_SSLMODE=disable
 
 JWT_SECRET=jwtsecret
@@ -125,12 +122,12 @@ A API possuí, atualmente, 4 arquivos de configuração escritos em _yaml_.
 
 São eles: 
 
-- [`permissions.yaml`](https://github.com/swibly/arkhon-api/blob/main/config/permissions.yaml)
-- [`postgres.yaml`](https://github.com/swibly/arkhon-api/blob/main/config/postgres.yaml)
-- [`router.yaml`](https://github.com/swibly/arkhon-api/blob/main/config/router.yaml)
-- [`security.yaml`](https://github.com/swibly/arkhon-api/blob/main/config/security.yaml)
+- [`permissions.yaml`](https://github.com/swibly/swibly-api/blob/main/config/permissions.yaml)
+- [`postgres.yaml`](https://github.com/swibly/swibly-api/blob/main/config/postgres.yaml)
+- [`router.yaml`](https://github.com/swibly/swibly-api/blob/main/config/router.yaml)
+- [`security.yaml`](https://github.com/swibly/swibly-api/blob/main/config/security.yaml)
 
-Esses arquivos de configuração são projetados para ser facilmente modificáveis. Para introduzir variáveis de ambiente (locais ou _system-wide_) na configuração, basta usar `$NOME_DA_VARIAVEL`. Por exemplo, no arquivo [`security.yaml`](https://github.com/swibly/arkhon-api/blob/main/config/security.yaml):
+Esses arquivos de configuração são projetados para ser facilmente modificáveis. Para introduzir variáveis de ambiente (locais ou _system-wide_) na configuração, basta usar `$NOME_DA_VARIAVEL`. Por exemplo, no arquivo [`security.yaml`](https://github.com/swibly/swibly-api/blob/main/config/security.yaml):
 
 ```yaml
 # ...
