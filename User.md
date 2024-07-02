@@ -71,6 +71,28 @@ Esta página é dedicada ao grupo de rotas responsável pelo gerenciamento de us
 
 - Bearer/Authorization (Autenticação JWT)
 
+## GET `/permissions`
+
+### Retorno
+
+- Statuses possíveis: `200`, `404`, `500`
+
+```jsonc
+string[]
+```
+
+```json
+{
+  "error": "string"
+}
+```
+
+---
+
+### Headers Obrigatórios
+
+- Nenhum
+
 ## GET `/followers?page&perpage`
 
 ### Queries URL
