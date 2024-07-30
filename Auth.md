@@ -227,7 +227,7 @@ Não é necessário um body.
 import axios from "axios";
 
 // Definimos uma URL base para todas as nossas operações posteriores
-const baseURL = "https://api.swibly.org/v1/auth";
+const baseURL = "https://api.swibly.com.br/v1/auth";
 
 async function registerUser(newUser: RegisterBody): Promise<string> {
   try {
@@ -270,7 +270,7 @@ const token = await registerUser({
   firstname: "André",
   lastname: "Albanese",
   username: "devkcud",
-  email: "devkcud@swibly.org",
+  email: "devkcud@swibly.com.br",
   password: "C0mpl3%P@$sW0rd!",
 });
 

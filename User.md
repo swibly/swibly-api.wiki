@@ -288,7 +288,7 @@ string[]
 import axios from "axios";
 
 // Definimos uma URL base para todas as nossas operações posteriores
-const baseURL = "https://api.swibly.org/v1/user";
+const baseURL = "https://api.swibly.com.br/v1/user";
 
 async function getUserProfile(name: string): Promise<User | null> {
   try {

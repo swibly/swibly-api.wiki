@@ -102,7 +102,7 @@ Esta página é dedicada ao grupo de rotas responsável pela pesquisa genérica.
 import axios from "axios";
 
 // Definimos uma URL base para todas as nossas operações posteriores
-const baseURL = "https://api.swibly.org/v1/search";
+const baseURL = "https://api.swibly.com.br/v1/search";
 
 const page = 1;
 const perpage = 10;

@@ -8,7 +8,7 @@ Com a chave em maos, podemos fazer nossas requisições. Um exemplo de requisiç
 import axios from "axios";
 
 // Certifique-se de que a chave de API tenha as permissões necessárias
-await axios.get("https://api.swibly.org/v1/user/johndoe/profile", {
+await axios.get("https://api.swibly.com.br/v1/user/johndoe/profile", {
   headers: { "X-API-KEY": "minha-chave" },
 });
 ```
