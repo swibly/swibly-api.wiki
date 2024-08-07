@@ -26,5 +26,5 @@ Permissões: API key + EnabledKeyManagement
 - GET `/key/mine` (Required Authorization Bearer)
 - POST `/key/create` (Optional Authorization Bearer for stablishing ownership)
 - GET `/key/:id`
-- DELETE `/key/:id/destroy`
-- PATCH `/key/:id/update`
+- DELETE `/key/:id`
+- PATCH `/key/:id`
